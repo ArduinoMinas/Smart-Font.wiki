@@ -1,0 +1,1 @@
+O diodo zener neste projeto será usado na fase inicial antes que apresentemos a versão com regulador de tensão.
