@@ -1,0 +1,1 @@
+O regulador de tenção que iremos usar neste projeto é o LM117 regulável, é um regulador de tensão que permite obter tensões de 1,8v até 32V com regulagem através de um simples potenciômetro.
