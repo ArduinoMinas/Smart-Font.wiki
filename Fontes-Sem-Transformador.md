@@ -2,7 +2,7 @@ Vamos discutir abaixo como criar fontes de energia em baixa tensão, preferencia
 
 Antes de tudo é preciso compreender o funcionamento do capacitor, então sugiro a leitura da página "[Como Funciona o Capacitor](Como Funciona o Capacitor)", assim poderá entenderá melhor como será usado aqui para obter nossa tensão desejada.
 
-É importante também entender [Como Funciona o Diodo Zener](./Como Funciona o Diodo Zener) e como [Como Funciona o Regulador de Tensão](./Como Funciona o Regulador de Tensão)".
+É importante também entender [Como Funciona o Diodo Zener](Como Funciona o Diodo Zener) e como [Como Funciona o Regulador de Tensão](Como Funciona o Regulador de Tensão)".
 
 Existem várias formas de se desenvolver uma fonte capacitiva, eu vou seguir um modelo próprio por mim proposto e que deve ser ajustado conforme a necessidade de cada um.
 
