@@ -1,0 +1,1 @@
+Abaixo será descrito rapidamente como funciona o capacitor, veja o subtitulo Reatância Capacitiva para compreender como este conceito será aplicado nesta fonte.
